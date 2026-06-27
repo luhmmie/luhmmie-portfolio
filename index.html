@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Odunayo Pelumi — Portfolio</title>
+</head>
+<body>
+
+<div class="nav-bar">
+    <div class="logo">
+        <a href="./index.html"><h1>OP</h1></a>
+    </div>
+    <div class="nav-content">
+        <ul class="nav-list" id="nav-list">
+            <li><a href="#about-section">About</a></li>
+            <li><a href="#skill-section">Skills</a></li>
+            <li><a href="#project-section">Projects</a></li>
+            <li><a href="#contact-section">Contact</a></li>
+        </ul>
+    </div>
+    <button class="hamburger" id="hamburger">
+        <img src="./images/hamburger.png">
+    </button>
+</div>
+<div class="intro" id="intro">
+    <div class="intro-content">
+        <h3>HI, I'M</h3>
+        <h1 id="typed-name">Odunayo Pelumi</h1>
+        <p class="role">Frontend Developer & UI Designer</p>
+        <p class="location">Based in Lagos, Nigeria</p>
+        <div class="intro-btn">
+            <button class="btn-1" onclick="document.getElementById('project-section').scrollIntoView({behavior: 'smooth'})">View my work</button>
+            <button class="btn-2" onclick="document.getElementById('contact-section').scrollIntoView({behavior: 'smooth'})">Contact me</button>
+        </div>
+    </div>
+    <div class="intro-img">
+        <img src="./images/pelumi.jpg" alt="Odunayo Pelumi">
+    </div>
+</div>
+
+<div id="about-section" class="hidden">
+    <div class="about-content">
+        <h5>ABOUT ME</h5>
+        <h3>Building beautiful things for the web</h3>
+        <p>I'm a frontend developer and UI designer currently studying Computer Science at the University of Ibadan. I love turning ideas into clean, functional interfaces — from luxury brand redesigns to local-first web apps.</p>
+    </div>
+    <div class="about-img">
+        <div class="img-placeholder">OP</div>
+    </div>
+</div>
+
+<div class="skill-section hidden" id="skill-section">
+    <h1>SKILLS</h1>
+    <h3>What I work with</h3>
+    <ul class="skill-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Canva</li>
+        <li>Figma</li>
+        <li>React</li>
+        <li>UI Design</li>
+        <li>Responsive Design</li>
+        <li>Git & GitHub</li>
+    </ul>
+</div>
+
+<div id="project-section" class="hidden">
+    <div class="project-text">
+        <p>PROJECTS</p>
+        <h1>Things I've built</h1>
+    </div>
+    <div class="project-box">
+        <div class="project-card">
+            <div class="project-img">Essentielle</div>
+            <h3>Essentielle</h3>
+            <p>A luxury e-commerce skincare website redesign — 5 pages</p>
+            <div class="project-btns">
+                <button onclick="window.open('https://luhmmie.github.io/essentielle-redesign', '_blank')">Live site</button>
+                <button onclick="window.open('https://github.com/luhmmie/essentielle-redesign', '_blank')">GitHub</button>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-img">SkillsNG</div>
+            <h3>SkillsNG</h3>
+            <p>Nigerian skills marketplace concept UI</p>
+            <div class="project-btns">
+                <button onclick="window.open('#', '_blank')">Live site</button>
+                <button onclick="window.open('#', '_blank')">GitHub</button>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-img">Aurum</div>
+            <h3>Aurum</h3>
+            <p>Dark luxury animated login/signup page</p>
+            <div class="project-btns">
+                <button onclick="window.open('#', '_blank')">Live site</button>
+                <button onclick="window.open('#', '_blank')">GitHub</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="contact-section" class="hidden">
+    <p>CONTACT</p>
+    <h1>Let's work together</h1>
+    <h3>Open to frontend internships and freelance projects</h3>
+    <a href="mailto:faithodun2@gmail.com" class="email-link">faithodun2@gmail.com</a>
+    <div class="social-icons">
+        <a href="https://github.com/luhmmie" target="_blank" rel="noopener noreferrer">
+            <img src="./images/icons8-github-logo-30.png" alt="Github">
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+            <img src="./images/icons8-linkedin-30.png" alt="LinkedIn">
+        </a>
+        <a href="https://www.instagram.com/luh_mmie" target="_blank" rel="noopener noreferrer">
+            <img src="./images/icons8-instagram-logo-50.png" alt="Instagram">
+        </a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
