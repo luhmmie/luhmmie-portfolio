@@ -29,6 +29,7 @@ My personal portfolio website showcasing my frontend development and UI design w
 - [Essentielle Redesign](https://luhmmie.github.io/essentielle-redesign) — Luxury skincare website
 - SkillsNG — Nigerian skills marketplace UI (coming soon)
 - Aurum — Dark luxury login page (coming soon)
+- sliding login Page Panel
 
 ## Author
 Odunayo Pelumi — Frontend Developer & UI Designer
